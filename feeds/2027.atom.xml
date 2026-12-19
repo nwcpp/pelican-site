@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom"><title>Northwest C++ Users’ Group - 2027</title><link href="http://nwcpp.org/" rel="alternate"></link><link href="http://nwcpp.org/feeds/2027.atom.xml" rel="self"></link><id>http://nwcpp.org/</id><updated>2026-12-19T00:00:00-08:00</updated><entry><title>Jan 14, 2027: Building a Local AI Agent</title><link href="http://nwcpp.org/Jan-2027.html" rel="alternate"></link><published>2026-12-19T00:00:00-08:00</published><updated>2026-12-19T00:00:00-08:00</updated><author><name>Lloyd Moore</name></author><id>tag:nwcpp.org,2026-12-19:/Jan-2027.html</id><summary type="html">&lt;div class="section" id="new-schedule"&gt;
+&lt;h2&gt;New&amp;nbsp;Schedule&lt;/h2&gt;
+&lt;div class="line-block"&gt;
+&lt;div class="line"&gt;In 2027 we will start meeting on the &lt;span class="caps"&gt;SECOND&lt;/span&gt; Thursday of each month instead of the third.&lt;/div&gt;
+&lt;div class="line"&gt;This allows us to get a better room, less congested parking and folks no longer have to&lt;/div&gt;
+&lt;div class="line"&gt;choose between going to &lt;span class="caps"&gt;NWCPP&lt;/span&gt; or several other user groups that meet on the …&lt;/div&gt;&lt;/div&gt;&lt;/div&gt;</summary><content type="html">&lt;div class="section" id="new-schedule"&gt;
+&lt;h2&gt;New&amp;nbsp;Schedule&lt;/h2&gt;
+&lt;div class="line-block"&gt;
+&lt;div class="line"&gt;In 2027 we will start meeting on the &lt;span class="caps"&gt;SECOND&lt;/span&gt; Thursday of each month instead of the third.&lt;/div&gt;
+&lt;div class="line"&gt;This allows us to get a better room, less congested parking and folks no longer have to&lt;/div&gt;
+&lt;div class="line"&gt;choose between going to &lt;span class="caps"&gt;NWCPP&lt;/span&gt; or several other user groups that meet on the third Thursday!&lt;/div&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+&lt;div class="section" id="time-and-location"&gt;
+&lt;h2&gt;Time and&amp;nbsp;Location&lt;/h2&gt;
+&lt;div class="line-block"&gt;
+&lt;div class="line"&gt;&lt;span class="caps"&gt;THURSDAY&lt;/span&gt;, Jan 14, 2027 at 6:30 &lt;span class="caps"&gt;PM&lt;/span&gt; to 8:00 &lt;span class="caps"&gt;PM&lt;/span&gt;&lt;/div&gt;
+&lt;div class="line"&gt;&lt;br /&gt;&lt;/div&gt;
+&lt;div class="line"&gt;In Person:&lt;/div&gt;
+&lt;div class="line"&gt;Bellevue City Hall, Room 1E-121&lt;/div&gt;
+&lt;div class="line"&gt;450 110th Ave &lt;span class="caps"&gt;NE&lt;/span&gt;&lt;/div&gt;
+&lt;div class="line"&gt;Bellevue, &lt;span class="caps"&gt;WA&lt;/span&gt; 98004&lt;/div&gt;
+&lt;div class="line"&gt;&lt;a class="reference external" href="https://www.google.com/maps/place//&amp;#64;47.6144305,-122.1929512,18z?entry=ttu&amp;amp;g_ep=EgoyMDI1MDczMC4wIKXMDSoASAFQAw%3D%3D"&gt;Directions&lt;/a&gt;&lt;/div&gt;
+&lt;div class="line"&gt;Free public parking is available from 110th Ave &lt;span class="caps"&gt;NE&lt;/span&gt;, and marked &amp;#8220;City Hall Parking&amp;#8221;. Additional free parking is located along the light rail line.&lt;/div&gt;
+&lt;div class="line"&gt;Bellevue City Hall is located adjacent to the Bellevue Transit Center for those wanting to take public transportation!&lt;/div&gt;
+&lt;div class="line"&gt;&lt;br /&gt;&lt;/div&gt;
+&lt;div class="line"&gt;Remote:&lt;/div&gt;
+&lt;div class="line"&gt;On Line Using Microsoft Teams&lt;/div&gt;
+&lt;div class="line"&gt;&lt;a class="reference external" href="https://teams.microsoft.com/meet/240607020284048?p=tcCzJD7DoE017QCwC8"&gt;Click here to join the meeting&lt;/a&gt;&lt;/div&gt;
+&lt;div class="line"&gt;&lt;br /&gt;&lt;/div&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+&lt;div class="section" id="title"&gt;
+&lt;h2&gt;Title&lt;/h2&gt;
+&lt;p&gt;Building a Local &lt;span class="caps"&gt;AI&lt;/span&gt;&amp;nbsp;Agent&lt;/p&gt;
+&lt;/div&gt;
+&lt;div class="section" id="abstract"&gt;
+&lt;h2&gt;Abstract&lt;/h2&gt;
+&lt;p&gt;Building a Local &lt;span class="caps"&gt;AI&lt;/span&gt; Agent explores how to build and configure a powerful, self-hosted &lt;span class="caps"&gt;AI&lt;/span&gt; assistant that runs entirely
+on your own hardware. The presentation walks through the technology stack, including hardware selection, operating systems,
+local &lt;span class="caps"&gt;LLM&lt;/span&gt; runtimes, model selection, and agent software, using a practical implementation based on &lt;span class="caps"&gt;LM&lt;/span&gt; Studio
+and Hermes Agent. It covers configuring the agent with memory, tools, integrations, and custom skills, along with
+important security considerations and best practices for managing an autonomous assistant. Whether motivated by privacy,
+security, cost, or simply the desire to learn, attendees will leave with a practical roadmap for building and running
+their own local &lt;span class="caps"&gt;AI&lt;/span&gt;&amp;nbsp;agent.&lt;/p&gt;
+&lt;/div&gt;
+&lt;div class="section" id="speaker-bio"&gt;
+&lt;h2&gt;Speaker&amp;nbsp;Bio&lt;/h2&gt;
+&lt;p&gt;Lloyd Moore is the founder and owner of CyberData Corporation, which provides consulting services in the aerospace, robotics, machine vision and industrial automation fields.
+Lloyd has worked in software industry for 35 years. His formal training is in biological-based artificial intelligence, electronics, and psychology. Lloyd is also currently
+the president of the Northwest C++ User&amp;#8217;s Group and an organizer of the Seattle Robotics Society Robothon&amp;nbsp;event.&lt;/p&gt;
+&lt;/div&gt;
+&lt;div class="section" id="resources"&gt;
+&lt;h2&gt;Resources&lt;/h2&gt;
+&lt;p&gt;Coming&amp;nbsp;Soon!&lt;/p&gt;
+&lt;/div&gt;
+&lt;div class="section" id="digital-media-links"&gt;
+&lt;h2&gt;Digital Media&amp;nbsp;Links&lt;/h2&gt;
+&lt;ul class="simple"&gt;
+&lt;li&gt;Sign up for our &lt;a class="reference external" href="http://groups.google.com/group/NwcppAnnounce"&gt;announcements mailing list&lt;/a&gt; If you want to be more involved, sign up for our &lt;a class="reference external" href="http://groups.google.com/group/nwcpp-volunteers"&gt;volunteers&lt;/a&gt;&amp;nbsp;list&lt;/li&gt;
+&lt;li&gt;Check out our web page at &lt;a class="reference external" href="http://www.nwcpp.org/"&gt;http://www.nwcpp.org/&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;Follow &lt;a class="reference external" href="http://twitter.com/nwcpp"&gt;&amp;#64;nwcpp&lt;/a&gt; on&amp;nbsp;Twitter&lt;/li&gt;
+&lt;li&gt;Join our &lt;a class="reference external" href="https://www.facebook.com/groups/344125680930/"&gt;Facebook&amp;nbsp;Group&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;Tune in to our &lt;a class="reference external" href="http://www.youtube.com/user/NWCPP"&gt;YouTube&lt;/a&gt; and &lt;a class="reference external" href="https://vimeo.com/nwcpp"&gt;Vimeo&lt;/a&gt;&amp;nbsp;channels&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/div&gt;
+</content><category term="2027"></category></entry></feed>
