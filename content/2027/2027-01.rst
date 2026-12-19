@@ -1,0 +1,64 @@
+Jan 14, 2027: Building a Local AI Agent
+##############################################################################################
+
+:date: 2026-12-19
+:slug: Jan-2027
+:author: Lloyd Moore
+
+New Schedule
+~~~~~~~~~~~~~~~~~
+| In 2027 we will start meeting on the SECOND Thursday of each month instead of the third.
+| This allows us to get a better room, less congested parking and folks no longer have to
+| choose between going to NWCPP or several other user groups that meet on the third Thursday!
+
+Time and Location
+~~~~~~~~~~~~~~~~~
+| THURSDAY, Jan 14, 2027 at 6:30 PM to 8:00 PM
+|
+| In Person:
+| Bellevue City Hall, Room 1E-121
+| 450 110th Ave NE
+| Bellevue, WA 98004
+| `Directions <https://www.google.com/maps/place//@47.6144305,-122.1929512,18z?entry=ttu&g_ep=EgoyMDI1MDczMC4wIKXMDSoASAFQAw%3D%3D>`_
+| Free public parking is available from 110th Ave NE, and marked "City Hall Parking". Additional free parking is located along the light rail line.
+| Bellevue City Hall is located adjacent to the Bellevue Transit Center for those wanting to take public transportation!
+|
+| Remote:
+| On Line Using Microsoft Teams
+| `Click here to join the meeting <https://teams.microsoft.com/meet/240607020284048?p=tcCzJD7DoE017QCwC8>`_
+|
+
+Title
+~~~~~
+Building a Local AI Agent
+
+Abstract
+~~~~~~~~~
+
+Building a Local AI Agent explores how to build and configure a powerful, self-hosted AI assistant that runs entirely
+on your own hardware. The presentation walks through the technology stack, including hardware selection, operating systems,
+local LLM runtimes, model selection, and agent software, using a practical implementation based on LM Studio
+and Hermes Agent. It covers configuring the agent with memory, tools, integrations, and custom skills, along with
+important security considerations and best practices for managing an autonomous assistant. Whether motivated by privacy,
+security, cost, or simply the desire to learn, attendees will leave with a practical roadmap for building and running
+their own local AI agent.
+
+Speaker Bio
+~~~~~~~~~~~
+
+Lloyd Moore is the founder and owner of CyberData Corporation, which provides consulting services in the aerospace, robotics, machine vision and industrial automation fields.
+Lloyd has worked in software industry for 35 years. His formal training is in biological-based artificial intelligence, electronics, and psychology. Lloyd is also currently
+the president of the Northwest C++ User's Group and an organizer of the Seattle Robotics Society Robothon event.
+
+Resources
+~~~~~~~~~
+
+Coming Soon!
+
+Digital Media Links
+~~~~~~~~~~~~~~~~~~~
+* Sign up for our `announcements mailing list <http://groups.google.com/group/NwcppAnnounce>`_ If you want to be more involved, sign up for our `volunteers <http://groups.google.com/group/nwcpp-volunteers>`_ list
+* Check out our web page at http://www.nwcpp.org/
+* Follow `@nwcpp <http://twitter.com/nwcpp>`_ on Twitter
+* Join our `Facebook Group <https://www.facebook.com/groups/344125680930/>`_
+* Tune in to our `YouTube <http://www.youtube.com/user/NWCPP>`_ and `Vimeo <https://vimeo.com/nwcpp>`_ channels
