@@ -1,4 +1,4 @@
-Jan 14, 2027: Building a Local AI Agent
+Jan 28, 2027: Building a Local AI Agent
 ##############################################################################################
 
 :date: 2026-12-19
@@ -7,16 +7,16 @@ Jan 14, 2027: Building a Local AI Agent
 
 New Schedule
 ~~~~~~~~~~~~~~~~~
-| In 2027 we will start meeting on the SECOND Thursday of each month instead of the third.
+| In 2027 we will start meeting on the FOURTH Thursday of each month instead of the third.
 | This allows us to get a better room, less congested parking and folks no longer have to
 | choose between going to NWCPP or several other user groups that meet on the third Thursday!
 
 Time and Location
 ~~~~~~~~~~~~~~~~~
-| THURSDAY, Jan 14, 2027 at 6:30 PM to 8:00 PM
+| THURSDAY, Jan 28, 2027 at 6:30 PM to 8:00 PM
 |
 | In Person:
-| Bellevue City Hall, Room 1E-121
+| Bellevue City Hall, Room 1E-120
 | 450 110th Ave NE
 | Bellevue, WA 98004
 | `Directions <https://www.google.com/maps/place//@47.6144305,-122.1929512,18z?entry=ttu&g_ep=EgoyMDI1MDczMC4wIKXMDSoASAFQAw%3D%3D>`_
